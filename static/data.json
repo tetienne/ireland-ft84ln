@@ -1358,7 +1358,7 @@
         },
         {
           "name": "Cliffs of Moher",
-          "desc": "Falaises de 214m sur 8 km. Centre Atlantic Edge. Macareux en aout. Parking officiel : 8 EUR/pers. <strong>Bon plan</strong> : parking fermier 800m avant (direction Liscannor) a 2 EUR/vehicule. Coupe-vent indispensable. Rester dans la zone balisee avec les enfants.",
+          "desc": "Falaises de 214m sur 8 km. Centre Atlantic Edge. <strong>Bon plan 2026</strong> : la navette <em>Burren &amp; Cliffs Explorer</em> est gratuite ET donne l'entree gratuite au site — arrets a Ennistymon, Lahinch, Liscannor, Doolin, mais aussi Caherconnell et Poulnabrone. Sinon billet horodate a reserver en ligne (8 EUR/adulte hors pointe, 12 EUR entre 11h et 16h) plus 10 EUR de parking. Coupe-vent indispensable. Rester dans la zone balisee avec les enfants.",
           "icon": "fa-mountain-sun",
           "iconClass": "nature",
           "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Cliffs-Of-Moher-OBriens-From-South.JPG",
@@ -1372,8 +1372,8 @@
           "trailMap": "https://www.sportireland.ie/sites/default/files/media/document/2020-05/cliffs-of-moher-coastal-walk-map.pdf",
           "parking": {
             "location": "Parking officiel au Visitor Centre (reserver en ligne !)",
-            "cost": "7 EUR/adulte en ligne, enfants gratuits",
-            "tip": "Alternative : parking fermier 800m avant (dir. Liscannor), 2-5 EUR/vehicule en cash. Avec enfants, le centre officiel est plus sur (chemins clotures).",
+            "cost": "10 EUR/vehicule, en plus du billet d'entree horodate",
+            "tip": "Le parking fermier de Liscannor n'est plus une option : ferme sur decision du conseil de Clare le 23/07/2025, et les 6 km de sentier cotier Liscannor / Hag's Head vers le Visitor Centre sont fermes pour raisons de securite. La navette gratuite (entree comprise) remplace ce plan.",
             "gmaps": "https://www.google.com/maps/search/?api=1&query=Cliffs+of+Moher+Visitor+Centre+Parking"
           }
         },
@@ -1471,8 +1471,8 @@
             "amount": 28
           },
           {
-            "label": "Parking Cliffs of Moher (fermier)",
-            "amount": 2
+            "label": "Cliffs of Moher (navette gratuite, entree comprise)",
+            "amount": 0
           },
           {
             "label": "Pique-nique / dejeuner",
@@ -1487,8 +1487,8 @@
             "amount": 10
           }
         ],
-        "total": 115,
-        "notes": "Parking fermier 800m avant les Cliffs (direction Liscannor) a 2-5 EUR/vehicule au lieu de 10 EUR/adulte au parking officiel (ou 7 EUR en ligne, enfants gratuits). Economie de 10-25 EUR pour une famille."
+        "total": 113,
+        "notes": "La navette Burren & Cliffs Explorer est gratuite et donne l'entree gratuite aux Cliffs of Moher : 0 EUR au lieu d'environ 34 EUR (2 adultes en creneau de pointe + 2 enfants + 10 EUR de parking). Elle s'arrete a Ennistymon et Lahinch, donc on laisse la voiture au logement. Le parking fermier de Liscannor a ferme en juillet 2025."
       },
       "dayRoute": [
         [53.3017, -8.7489],
@@ -1663,10 +1663,12 @@
           "stop": "Cliffs of Moher",
           "icon": "fa-mountain-sun",
           "tips": [
-            "Parking fermier 800m avant (dir. Liscannor) : 2 EUR/vehicule",
+            "Navette Burren & Cliffs Explorer : gratuite, entree du site offerte, toutes les 15-45 min, sans reservation (21 mai - 20 sept)",
+            "Parking fermier de Liscannor ferme depuis juillet 2025 — ne plus compter dessus",
+            "Sentier cotier reduit a environ 1 km de part et d'autre du centre : le troncon sud vers Hag's Head est ferme",
+            "Sans navette : reserver un creneau apres 16h (8 EUR/adulte au lieu de 12 EUR en pointe)",
             "Coupe-vent indispensable, meme en aout",
-            "Rester dans la zone balisee avec les enfants (pas de barriere par endroits)",
-            "Macareux visibles en aout pres de O'Brien's Tower"
+            "Rester dans la zone balisee avec les enfants (pas de barriere par endroits)"
           ]
         },
         {

@@ -187,7 +187,7 @@ Le resultat contient `duration` (secondes) et `distance` (metres).
 
 ## Conseils cles issus des forums et TripAdvisor
 
-- **Cliffs of Moher** : parking officiel 8 EUR/pers (!). Parking fermier 800m avant (dir. Liscannor) = 2 EUR/vehicule. Arriver apres 16h. Coupe-vent obligatoire. Zone balisee avec enfants.
+- **Cliffs of Moher** : la navette gratuite Burren & Cliffs Explorer donne l'entree gratuite au site (21 mai - 20 sept, arrets Ennistymon / Lahinch / Liscannor / Doolin / Caherconnell / Poulnabrone). Sinon billet horodate 8 EUR/adulte hors pointe, 12 EUR de 11h a 16h, + 10 EUR de parking. Le parking fermier de Liscannor a ferme (23/07/2025) et le sentier cotier sud vers Hag's Head est ferme : le plan "parking a 2 EUR" n'existe plus. Arriver apres 16h. Coupe-vent obligatoire. Zone balisee avec enfants.
 - **Caherconnell Fort** : famille ~28 EUR (fort + demo chiens de berger). 4.9/5 TripAdvisor. Les enfants caressent les border collies et agneaux.
 - **Sky Road** : Upper Sky Road = meilleures vues. Ideal au coucher du soleil (17-18h). Route etroite.
 - **Dog's Bay** : sable blanc corallien, eau turquoise. Tour de la presqu'ile 2h a pied.
@@ -203,7 +203,7 @@ Le resultat contient `duration` (secondes) et `distance` (metres).
 ## Tarifs verifies (2025-2026)
 
 - Heritage Card : 40 EUR/adulte, enfants < 12 ans gratuit
-- Cliffs of Moher : 8 EUR/pers parking officiel (ou 2 EUR/vehicule parking fermier)
+- Cliffs of Moher : gratuit via la navette Burren & Cliffs Explorer, sinon 8-12 EUR/adulte (billet horodate) + 10 EUR de parking
 - Caherconnell Fort + demo : famille ~28 EUR
 - Kylemore Abbey : famille 45 EUR
 - Newgrange : famille 48 EUR (Heritage Card acceptee)
