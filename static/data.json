@@ -1688,20 +1688,20 @@
       "title": "Plage & Birr Castle",
       "isoDate": "2026-08-21",
       "routeIcon": "fa-chess-rook",
-      "routeDesc": "Ennistymon → Lahinch → Ennis → Birr Castle → Banagher · ~2h22 de route",
-      "morning": "<strong>Matin tranquille</strong> a <a href=\"https://www.google.com/maps/search/?api=1&query=Lahinch+Beach+Ireland\" target=\"_blank\">Lahinch</a> : derniere seance plage, baignade, jeux. Depart vers 11h30. <strong>31 min</strong> jusqu'a <a href=\"https://www.google.com/maps/search/?api=1&query=Ennis+Ireland\" target=\"_blank\"><strong>Ennis</strong></a>, jolie ville medievale, pour le dejeuner. Balade dans les ruelles colorees. Puis <strong>1h33</strong> de route vers <a href=\"https://www.google.com/maps/search/?api=1&query=Birr+Castle+Demesne+Ireland\" target=\"_blank\"><strong>Birr Castle</strong></a>. Arrivee vers 15h. Apres-midi au domaine : <strong>Treehouse Playground</strong> (enorme aire de jeux en bois), <strong>I Spy Science Trail</strong> (parcours scientifique), le <strong>Grand Telescope</strong> (plus grand telescope historique du monde), jardins et lac. Les enfants vont adorer ! Nuit a Banagher, <strong>13 min</strong> au nord de Birr.",
+      "routeDesc": "Ennistymon → Lahinch → Quin Abbey → Craggaunowen → Birr Castle → Banagher · ~2h41 de route",
+      "morning": "<strong>Matin plage</strong> a <a href=\"https://www.google.com/maps/search/?api=1&query=Lahinch+Beach+Ireland\" target=\"_blank\">Lahinch</a> : derniere baignade, jeux, chateaux de sable. Depart vers 10h45 (on evite Ennis, trop urbain, et on coupe la route par la campagne du Clare). <strong>45 min</strong> jusqu'au village de <a href=\"https://www.google.com/maps/search/?api=1&query=Quin+Abbey+Ireland\" target=\"_blank\"><strong>Quin</strong></a> : pique-nique ou pub au pied de l'<strong>abbaye franciscaine</strong> (ruines gratuites, cloitre intact, escalier a vis a monter). Puis <strong>13 min</strong> jusqu'a <a href=\"https://www.google.com/maps/search/?api=1&query=Craggaunowen+The+Living+Past+Ireland\" target=\"_blank\"><strong>Craggaunowen</strong></a>, le musee celtique en plein air : <strong>crannog</strong> (village lacustre sur pilotis), <strong>ring fort</strong>, souterrain, chaussee de l'age du fer, le <strong>Brendan Boat</strong> (le bateau de cuir qui a traverse l'Atlantique en 1976), cochons sauvages et moutons Soay, et un vrai chateau du XVIe. Visite ~1h30, tout se fait dehors, les enfants touchent tout. Ensuite <strong>1h25</strong> de route (M18/M7 par Sixmilebridge et Nenagh) vers <a href=\"https://www.google.com/maps/search/?api=1&query=Birr+Castle+Demesne+Ireland\" target=\"_blank\"><strong>Birr Castle</strong></a>. Arrivee vers 16h : <strong>Treehouse Playground</strong>, <strong>I Spy Science Trail</strong>, le <strong>Grand Telescope</strong>, jardins et lac. Nuit a Banagher, <strong>13 min</strong> au nord de Birr.",
       "night": "Nuit a Banagher (pres de Birr)",
       "nightInfo": "Nuit a Banagher, bourg de l'Offaly sur la rive est du Shannon, au pied du pont qui fait passer en Galway. <strong>13 min</strong> de <a href=\"https://www.google.com/maps/search/?api=1&query=Birr+Ireland\" target=\"_blank\"><strong>Birr</strong></a>. Soiree tranquille avant la derniere journee.",
-      "rainyDay": "<strong>Birr Castle Science Centre</strong> (couvert, interactif, le Grand Telescope est visible meme sous la pluie) · Le Treehouse Playground est utilisable sauf par forte pluie",
-      "distanceKm": 164,
-      "driveMinutes": 142,
+      "rainyDay": "<strong>Craggaunowen est 100 % en plein air</strong> : sous la pluie, le remplacer par <strong>Bunratty Castle & Folk Park</strong> (couvert en partie, sur la meme route) ou filer directement sur le <strong>Birr Castle Science Centre</strong> (couvert, interactif) · Le Treehouse Playground reste utilisable sauf par forte pluie",
+      "distanceKm": 178,
+      "driveMinutes": 161,
       "highlight": null,
       "mapCenter": {
         "lat": 53.0914,
         "lng": -7.9133
       },
       "mapImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Birr_Castle_Demesne.jpg/960px-Birr_Castle_Demesne.jpg",
-      "mapDesc": "Lahinch, Ennis, Birr Castle",
+      "mapDesc": "Lahinch, Quin Abbey, Craggaunowen, Birr Castle",
       "stops": [
         {
           "name": "Lahinch Beach (matin)",
@@ -1721,21 +1721,37 @@
           }
         },
         {
-          "name": "Ennis",
-          "desc": "Jolie ville medievale du Clare. Ruelles colorees, boutiques, bon choix de restaurants pour le dejeuner.",
-          "icon": "fa-utensils",
-          "iconClass": "food",
+          "name": "Quin Abbey (dejeuner)",
+          "desc": "Abbaye franciscaine du XVe siecle en ruines, batie sur les fondations d'un chateau normand. <strong>Gratuit</strong>, parking gratuit, jamais bonde. Cloitre parmi les mieux conserves d'Irlande, escalier a vis a monter jusqu'a la tour pour la vue sur la campagne du Clare. Le village a un pub et de quoi pique-niquer au bord de la riviere Rine.",
+          "icon": "fa-church",
+          "iconClass": "monument",
           "photo": null,
-          "lat": 52.8432,
-          "lng": -8.9862,
-          "gmaps": "https://www.google.com/maps/search/?api=1&query=Ennis+Ireland",
-          "web": null,
-          "tripadvisor": "https://www.tripadvisor.fr/Tourism-g186583-Ennis_County_Clare-Vacations.html",
+          "lat": 52.8181,
+          "lng": -8.8655,
+          "gmaps": "https://www.google.com/maps/search/?api=1&query=Quin+Abbey+Ireland",
+          "web": "https://heritageireland.ie/unguided-sites/quin-franciscan-friary/",
+          "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g551484-d730004-Reviews-Quin_Abbey-Quin_Ennis_County_Clare.html",
           "routard": null,
           "parking": {
-            "location": "Parking Abbey Street ou Temple Gate Hotel",
-            "cost": "~1-2 EUR/h",
-            "gmaps": "https://www.google.com/maps/search/?api=1&query=Abbey+Street+Car+Park+Ennis"
+            "location": "Parking de l'abbaye, dans le village",
+            "cost": "Gratuit"
+          }
+        },
+        {
+          "name": "Craggaunowen — The Living Past",
+          "desc": "Musee archeologique en plein air, l'experience la plus irlandaise de la journee : un <strong>crannog</strong> reconstitue (village celte sur pilotis au milieu d'un lac, palissade de pieux), un <strong>ring fort</strong> avec sa maison de fermier du Ve siecle et son souterrain, une chaussee de l'age du fer, le <strong>Brendan Boat</strong> (le currach de cuir avec lequel Tim Severin a traverse l'Atlantique en 1976 pour prouver que Saint Brendan avait pu decouvrir l'Amerique), des cochons sauvages et des moutons Soay, et le <strong>chateau de Craggaunowen</strong> (tour-maison du XVIe siecle) inclus dans le billet. Famille ~26 EUR, visite 1h30.",
+          "icon": "fa-campground",
+          "iconClass": "culture",
+          "photo": null,
+          "lat": 52.811,
+          "lng": -8.7936,
+          "gmaps": "https://www.google.com/maps/search/?api=1&query=Craggaunowen+The+Living+Past+Ireland",
+          "web": "https://www.craggaunowen.ie/",
+          "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g551485-d1119061-Reviews-Craggaunowen-Sixmilebridge_County_Clare.html",
+          "routard": null,
+          "parking": {
+            "location": "Parking gratuit du site, a l'entree",
+            "cost": "Gratuit"
           }
         },
         {
@@ -1759,52 +1775,58 @@
       ],
       "schedule": [
         {
-          "time": "9h30",
+          "time": "9h00",
           "label": "Plage de Lahinch (baignade, jeux)",
           "icon": "fa-umbrella-beach",
           "duration": "1h30"
         },
         {
-          "time": "11h00",
+          "time": "10h30",
           "label": "Preparation depart",
           "icon": "fa-bed",
-          "duration": "30min"
+          "duration": "15min"
         },
         {
-          "time": "11h30",
-          "label": "Route vers Ennis",
+          "time": "10h45",
+          "label": "Route vers Quin (on contourne Ennis)",
           "icon": "fa-car",
           "duration": null
         },
         {
-          "time": "12h00",
-          "label": "Dejeuner a Ennis",
+          "time": "11h30",
+          "label": "Dejeuner / pique-nique a Quin + abbaye",
           "icon": "fa-utensils",
           "duration": "1h"
         },
         {
-          "time": "13h00",
-          "label": "Balade dans Ennis",
-          "icon": "fa-camera",
-          "duration": "30min"
-        },
-        {
-          "time": "13h30",
-          "label": "Route vers Birr",
+          "time": "12h30",
+          "label": "Route vers Craggaunowen",
           "icon": "fa-car",
           "duration": null
         },
         {
-          "time": "15h00",
-          "label": "Arrivee Birr, installation",
-          "icon": "fa-bed",
-          "duration": "30min"
+          "time": "12h45",
+          "label": "Craggaunowen (crannog, ring fort, Brendan Boat)",
+          "icon": "fa-campground",
+          "duration": "1h30"
         },
         {
-          "time": "15h30",
+          "time": "14h15",
+          "label": "Route vers Birr (M18 / M7 par Nenagh)",
+          "icon": "fa-car",
+          "duration": null
+        },
+        {
+          "time": "15h45",
+          "label": "Arrivee Birr",
+          "icon": "fa-bed",
+          "duration": "15min"
+        },
+        {
+          "time": "16h00",
           "label": "Birr Castle (Treehouse, telescope, jardins)",
           "icon": "fa-chess-rook",
-          "duration": "2h30"
+          "duration": "2h"
         },
         {
           "time": "18h30",
@@ -1816,8 +1838,12 @@
       "budget": {
         "entries": [
           {
-            "label": "Dejeuner Ennis",
-            "amount": 40
+            "label": "Dejeuner / pique-nique Quin",
+            "amount": 30
+          },
+          {
+            "label": "Craggaunowen (famille)",
+            "amount": 26
           },
           {
             "label": "Birr Castle Demesne (famille)",
@@ -1829,11 +1855,11 @@
           },
           {
             "label": "Carburant",
-            "amount": 20
+            "amount": 22
           }
         ],
-        "total": 135,
-        "notes": "Birr Castle ferme a 18h en ete. Arriver avant 15h30 pour profiter du domaine. Le Treehouse Playground est inclus dans l'entree."
+        "total": 153,
+        "notes": "Quin Abbey est gratuit. Craggaunowen ferme a 17h (derniere entree 16h) et n'ouvre que d'avril a mi-septembre : partir de Lahinch avant 11h. Birr Castle ferme a 18h."
       },
       "dayRoute": [
         [52.9401, -9.2934],
@@ -1878,11 +1904,17 @@
         [52.8256, -8.9708],
         [52.8276, -8.9397],
         [52.8273, -8.9369],
-        [52.8093, -8.932],
-        [52.7707, -8.917],
-        [52.7495, -8.8987],
-        [52.7246, -8.8681],
-        [52.7182, -8.8523],
+        [52.8258, -8.92],
+        [52.8212, -8.895],
+        [52.8181, -8.8655],
+        [52.8152, -8.83],
+        [52.811, -8.7936],
+        [52.798, -8.78],
+        [52.7793, -8.7622],
+        [52.76, -8.77],
+        [52.7414, -8.7789],
+        [52.729, -8.805],
+        [52.72, -8.825],
         [52.7146, -8.8389],
         [52.6957, -8.8242],
         [52.6951, -8.8055],
@@ -1988,16 +2020,29 @@
           "stop": "Lahinch Beach (matin)",
           "icon": "fa-umbrella-beach",
           "tips": [
-            "Profiter de la plage tot le matin avant le depart",
+            "Profiter de la plage tot le matin, depart 10h45 max pour tenir le programme",
             "Cours de surf possibles des 8 ans si reserve la veille"
           ]
         },
         {
-          "stop": "Ennis",
-          "icon": "fa-utensils",
+          "stop": "Quin Abbey (dejeuner)",
+          "icon": "fa-church",
           "tips": [
-            "Jolie ville medievale, agreable pour une pause dejeuner",
-            "Parking facile dans le centre"
+            "Gratuit, ouvert en acces libre, parking gratuit devant",
+            "Escalier a vis jusqu'a la tour : les enfants adorent, tenir la main dans les marches",
+            "Village minuscule : prevoir le pique-nique ou verifier l'ouverture du pub avant de compter dessus",
+            "Etape supprimable si on prefere donner 45 min de plus a Birr Castle"
+          ]
+        },
+        {
+          "stop": "Craggaunowen — The Living Past",
+          "icon": "fa-campground",
+          "tips": [
+            "Ouvert d'avril a mi-septembre seulement, 10h-17h, derniere entree 16h : verifier la veille sur craggaunowen.ie",
+            "Tout est en exterieur : chaussures fermees et coupe-vent obligatoires",
+            "Le crannog sur son lac et le ring fort sont le clou du spectacle pour les 5-8 ans",
+            "Le Brendan Boat est expose sous abri : l'histoire de la traversee de l'Atlantique en bateau de cuir fascine les enfants",
+            "Version courte possible en 1h si on est en retard, le circuit est une boucle"
           ]
         },
         {
@@ -2008,7 +2053,7 @@
             "I Spy Science Trail : parcours interactif parfait pour les 5-8 ans",
             "Le Grand Telescope est impressionnant meme pour les petits",
             "Jardins magnifiques, sentiers accessibles aux poussettes",
-            "Fermeture a 18h en ete, arriver tot pour en profiter"
+            "Fermeture a 18h en ete : avec Craggaunowen le matin, il reste 2h sur place, aller au Treehouse en premier"
           ]
         }
       ]

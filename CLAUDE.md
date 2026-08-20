@@ -21,16 +21,16 @@ Voyage en famille (2 adultes + 2 enfants de 5 et 8 ans) en Irlande, cote ouest /
 
 ## Itineraire final v3 (temps OSRM verifies — Connemara d'abord, Lahinch, Birr Castle)
 
-| Jour | Date      | Trajet                                                  | Conduite    | Nuit         |
-| ---- | --------- | ------------------------------------------------------- | ----------- | ------------ |
-| J1   | Dim 16/08 | Airport → Clondalkin (sud Dublin)                       | **24 min**  | Clondalkin   |
-| J2   | Lun 17/08 | Clondalkin → Belvedere House (dej) → Galway             | **2h45**    | Furbo        |
-| J3   | Mar 18/08 | Furbo → Roundstone → Dog's Bay → Clifden → Sky Road     | **2h34**    | Ballynahinch |
-| J4   | Mer 19/08 | Ballynahinch → Kylemore → Connemara NP → Galway         | **2h24**    | Athenry      |
-| J5   | Jeu 20/08 | Athenry → Caherconnell → Poulnabrone → Cliffs → Lahinch | **1h57**    | Ennistymon   |
-| J6   | Ven 21/08 | Ennistymon → Lahinch (plage) → Ennis (dej) → Birr       | **2h22**    | Banagher     |
-| J7   | Sam 22/08 | Banagher → Trim Castle → Hill of Tara → Balbriggan      | **2h40**    | Balbriggan   |
-| J8   | Dim 23/08 | Balbriggan → Terminal (M1, 23 km)                       | **~20 min** | —            |
+| Jour | Date      | Trajet                                                        | Conduite    | Nuit         |
+| ---- | --------- | ------------------------------------------------------------- | ----------- | ------------ |
+| J1   | Dim 16/08 | Airport → Clondalkin (sud Dublin)                             | **24 min**  | Clondalkin   |
+| J2   | Lun 17/08 | Clondalkin → Belvedere House (dej) → Galway                   | **2h45**    | Furbo        |
+| J3   | Mar 18/08 | Furbo → Roundstone → Dog's Bay → Clifden → Sky Road           | **2h34**    | Ballynahinch |
+| J4   | Mer 19/08 | Ballynahinch → Kylemore → Connemara NP → Galway               | **2h24**    | Athenry      |
+| J5   | Jeu 20/08 | Athenry → Caherconnell → Poulnabrone → Cliffs → Lahinch       | **1h57**    | Ennistymon   |
+| J6   | Ven 21/08 | Ennistymon → Lahinch → Quin Abbey (dej) → Craggaunowen → Birr | **~2h41**   | Banagher     |
+| J7   | Sam 22/08 | Banagher → Trim Castle → Hill of Tara → Balbriggan            | **2h40**    | Balbriggan   |
+| J8   | Dim 23/08 | Balbriggan → Terminal (M1, 23 km)                             | **~20 min** | —            |
 
 ### Detail des troncons OSRM (minutes)
 
@@ -40,9 +40,15 @@ J2: Clondalkin→Belvedere(60) + Belvedere→Galway(100) — M4 puis M6, dejeune
 J3: Furbo→Roundstone(82) + Roundstone→Dog'sBay(9) + Dog'sBay→Clifden(23) + Clifden→ClifdenCastle(3) + →SkyRoad(14) + SkyRoad→Ballynahinch(23)
 J4: Ballynahinch→Kylemore(32) + Kylemore→ConNP(7) + ConNP→Salthill(76) + Salthill→Atlantaquaria(1) + →Athenry(27)
 J5: Athenry→Caherconnell(60) + Caherconnell→Poulnabrone(7) + Poulnabrone→Cliffs(32) + Cliffs→Lahinch(14) + Lahinch→Ennistymon(5)
-J6: Ennistymon→Lahinch(5) + Lahinch→Ennis(31) + Ennis→Birr(93) + Birr→Banagher(13)
+J6: Ennistymon→Lahinch(5) + Lahinch→Quin(45) + Quin→Craggaunowen(13) + Craggaunowen→Birr(85) + Birr→Banagher(13)  [estimes]
 J7: Banagher→Trim(94) + Trim→Tara(22) + Tara→Balbriggan(44)
 ```
+
+Les temps J6 marques `[estimes]` n'ont pas pu etre valides par OSRM (API injoignable
+depuis l'environnement de dev au moment de la modification) : ils sont derives des
+troncons OSRM deja verifies (Lahinch→Ennis 31, Ennis→Birr 93) plus le detour
+Ennis→Quin→Craggaunowen→Sixmilebridge. A revalider en local avec la commande OSRM
+ci-dessous. Le trace `dayRoute` de J6 entre Ennis et la M18 est lui aussi approxime.
 
 J3 a J7 sont mesures de secteur d'hebergement a secteur d'hebergement (Furbo,
 Ballynahinch, Athenry, Ennistymon, Banagher, Balbriggan). Aucune de ces journees ne
@@ -64,14 +70,23 @@ Secteurs reellement reserves, alignes sur `static/data.json`. Sept logements dis
 
 ### Sites visites
 
-**Incontournables** : Galway (Latin Quarter, Salthill, Atlantaquaria), Kylemore Abbey, Connemara NP / Diamond Hill, Connemara (Roundstone, Dog's Bay, Clifden, Sky Road), Cliffs of Moher, Burren (Caherconnell Stone Fort, Poulnabrone Dolmen), Lahinch Beach, Birr Castle Demesne, Trim Castle, Hill of Tara
+**Incontournables** : Galway (Latin Quarter, Salthill, Atlantaquaria), Kylemore Abbey, Connemara NP / Diamond Hill, Connemara (Roundstone, Dog's Bay, Clifden, Sky Road), Cliffs of Moher, Burren (Caherconnell Stone Fort, Poulnabrone Dolmen), Lahinch Beach, Quin Abbey, Craggaunowen (crannog celte), Birr Castle Demesne, Trim Castle, Hill of Tara
 
-**Sacrifies** : Newgrange (trop loin du trajet principal), Bunratty Castle (detour), Cong (detour), Clonmacnoise (detour), Brigit's Garden, Doolin (sans interet sans la musique trad)
+**Sacrifies** : Newgrange (trop loin du trajet principal), Bunratty Castle (detour + double emploi avec Craggaunowen), Cong (detour), Clonmacnoise (detour), Brigit's Garden, Doolin (sans interet sans la musique trad), Ennis (on ne veut pas visiter de ville sur ce trajet)
 
 **Recuperables si le timing le permet** :
 
 - Newgrange : si J7 on fait Birr→Trim→Newgrange→Airport au lieu de Trim→Tara
 - Iles d'Aran : ferry depuis Doolin ou Rossaveal si une journee se libere
+
+**Alternatives J6 pour couper la route Lahinch → Birr sans passer par Ennis** :
+
+- **Craggaunowen** (retenu) : crannog celte + ring fort + Brendan Boat, 13 min apres Quin, ~+19 min sur la journee
+- **Dromineer, Lough Derg** : plage de lac, port, aire de jeux neuve, tables de pique-nique, gratuit. 10 min au nord de Nenagh, ~40 min avant Birr. Version gratuite et sans horaires, mais laisse un troncon Lahinch→Dromineer de ~1h40
+- **Nenagh Castle** : donjon rond normand a monter (101 marches), stop de 30 min quasi sur la route, option la moins chere en temps (~2h19 sur la journee)
+- **Bunratty Castle & Folk Park** : sur la M18, village-musee du XIXe avec personnages costumes. Trop gros (3h) pour tenir avec Birr Castle le meme jour, ce serait un echange, pas un ajout
+- **Portumna Castle (OPW, Heritage Card) + Forest Park** : cerfs, aire de jeux, rive du Shannon, mais impose de remonter par Gort/Loughrea, ~+22 min
+- **Lough Boora Discovery Park** : parc de tourbiere avec 24 sculptures monumentales, fairy trail, location de velos, gratuit. A 20 min au nord-est de Birr : plutot un plan B pour un creux J6 en fin de journee ou un depart J7
 
 ## Stack technique
 
@@ -197,6 +212,8 @@ Le resultat contient `duration` (secondes) et `distance` (metres).
 - **Connemara NP / Diamond Hill** : 3 sentiers (1,5 km facile → 3,8 km sommet). Gratuit.
 - **Kylemore Abbey** : arriver tot (cars des 10h). Jardins victoriens + eglise gothique miniature. Famille ~45 EUR.
 - **Lahinch Beach** : aire de jeux a cote, section baignade surveillee, cours surf des 8 ans.
+- **Craggaunowen** : musee celtique en plein air (crannog sur pilotis, ring fort, souterrain, Brendan Boat de Tim Severin, cochons sauvages, tour-maison XVIe). Famille ~26 EUR. Ouvert avril → mi-septembre, 10h-17h, derniere entree 16h. Tout en exterieur : coupe-vent obligatoire. ~1h30 de visite.
+- **Quin Abbey** : abbaye franciscaine XVe en ruines, gratuite, parking gratuit. Cloitre parmi les mieux conserves d'Irlande, escalier a vis jusqu'a la tour. 30 min. A 13 min de Craggaunowen.
 - **Birr Castle Demesne** : Treehouse Playground (enorme), Grand Telescope, I Spy Science Trail. Famille ~30 EUR. Ferme 18h.
 - **Galway** : 2-3h de visite suffisent. McDonagh's = fish & chips legendaire. Salthill Promenade + kicker la plaque.
 
@@ -211,4 +228,6 @@ Le resultat contient `duration` (secondes) et `distance` (metres).
 - Connemara National Park : gratuit
 - Hill of Tara : gratuit (Heritage Card)
 - Atlantaquaria : ~15 EUR/adulte, reduction enfants
+- Craggaunowen : famille ~26 EUR (adulte 9 EUR, enfant 6-16 ans 5 EUR, < 6 ans gratuit)
+- Quin Abbey : gratuit
 - Birr Castle Demesne : famille ~30 EUR
